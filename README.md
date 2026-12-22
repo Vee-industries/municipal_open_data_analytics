@@ -5,6 +5,7 @@ Two studies on public municipal data: which New York City contracts were awarded
 - **Built for:** the AI in Municipal Governance hackathon, August 2026 (two solo projects)
 - **Status:** complete
 - **Author:** Kevin Vaillancourt, working with an AI assistant (Claude); see [AI use](#ai-use)
+- **Licence:** Apache-2.0 for the code; the data files keep their sources' terms
 
 ## Projects
 
@@ -19,3 +20,7 @@ Two studies on public municipal data: which New York City contracts were awarded
 ## AI use
 
 Built with an AI assistant (Claude, Anthropic); every commit carries a Claude co-author line. The division of work is in [`municipal_coordination/docs/ai_use_disclosure.md`](municipal_coordination/docs/ai_use_disclosure.md).
+
+## Licence
+
+Apache-2.0 for the code. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). The data files come from New York City and City of Vancouver open data and keep their sources' terms.
