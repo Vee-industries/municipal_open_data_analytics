@@ -10,14 +10,14 @@ Predicts which New York City contracts were awarded without competition, and tes
 
 ## Results
 
-| Model | AUC without vendor history | AUC with vendor history | Gain (500 bootstrap resamples, 95% interval) |
+| Model | AUC without vendor history | AUC with vendor history | Gain, bootstrap median (500 resamples, 95% interval) |
 |---|---|---|---|
 | Gradient boosting | 0.795 | 0.858 | +0.062 (0.036 to 0.090) |
 | Logistic regression | 0.817 | 0.851 | +0.034 (0.016 to 0.053) |
 
 The gain was positive in all 500 resamples for both models.
 
-At a 5% false-positive rate the picture is mixed. Gradient boosting catches more non-competitive awards with vendor history (23% against 10%), while logistic regression catches fewer (16% against 29%). At 10% and 20% false-positive rates, vendor history helps both models.
+At a target false-positive rate of 5% (achieved: 3.7% to 4.5% on the test set) the picture is mixed. Gradient boosting catches more non-competitive awards with vendor history (23% against 10%), while logistic regression catches fewer (16% against 29%). At 10% and 20% false-positive rates, vendor history helps both models.
 
 ## Run
 

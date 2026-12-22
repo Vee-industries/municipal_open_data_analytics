@@ -2,7 +2,7 @@
 
 ## The 30-Second Takeaway
 
-Bureaucratic layers act as lossy compression channels. By analyzing Vancouver’s open engineering workforce data through a closed-form information retention model, we proved that traditional 4-layer hierarchical routing can drop up to 50% of frontline situational facts before they reach decision-makers. An automated, flattened pipeline—even with a 5% baseline error rate—drastically outperforms legacy reporting lines in raw data preservation.
+Layers of routing can act as lossy channels for frontline information. A closed-form retention model, set against the title structure in Vancouver's open Engineering Services pay data, shows that under its stated assumptions (synthesis probability 0.20, relay loss 0.20 per layer) four layers keep about half of frontline facts, while a single automated channel with an assumed 5% loss keeps 95%. The loss rates are assumptions, not measurements; the last two sections say what this does not show.
 
 ## Summary
 
@@ -84,7 +84,7 @@ We simulated 500 tickets × 5 facts under the same assumptions.
 
 - Simulated legacy retention: 0.510
 - Analytic legacy retention: 0.498
-- Gap: 0.012
+- Gap: 0.0125
 
 Under an independent-fact standard error of 0.010, the gap is 1.25 SE. Under a correlated-layer standard error of 0.022, the gap is 0.56 SE. Both are below 2 SE, consistent with finite-sample noise.
 

@@ -118,7 +118,7 @@ At s=0.20, d=0.20, L=4:
 
 - Analytic legacy retention: 0.498
 - Simulated legacy retention: 0.510
-- Gap: 0.012
+- Gap: 0.0125
 
 Standard error under independent-fact assumption: 0.010, gap = 1.25 SE.
 

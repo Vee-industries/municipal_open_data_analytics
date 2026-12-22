@@ -133,7 +133,7 @@ Result:
 
 ## Testing
 
-This project does not currently have an automated unit test suite like `run_all_tests.py`.
+This project does not have an automated unit test suite.
 
 Verification is performed by running the scripts in order and checking that:
 

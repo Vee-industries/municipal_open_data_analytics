@@ -88,7 +88,7 @@ At representative setting s=0.20, d=0.20, L=4:
 - Simulated legacy retention: 0.510
 - Analytic legacy retention: 0.498
 
-Gap: 0.012.
+Gap: 0.0125.
 
 Standard error checks:
 
