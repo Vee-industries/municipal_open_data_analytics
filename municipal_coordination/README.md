@@ -15,7 +15,7 @@ This project does not recommend eliminating specific roles. It measures what can
 
 The remuneration file includes only employees earning over $75,000. It is not a full department headcount.
 
-## Project Structure
+## Repository layout
 
 ```text
 municipal_coordination/
@@ -61,7 +61,7 @@ municipal_coordination/
 └── README.md
 ```
 
-## How to Run
+## Run it
 
 1. Place the raw CSV files in `data/raw/`.
 2. Run scripts in order from `01` to `15`:
@@ -86,7 +86,7 @@ python scripts/15_phase_diagram_sensitivity.py
 
 The later scripts depend on outputs from the earlier ones.
 
-## Key Results
+## Results
 
 ### Title-Derived Layer Composition
 
@@ -145,7 +145,7 @@ Verification is performed by running the scripts in order and checking that:
 
 The main integrity check is the comparison between analytic and simulated retention in `scripts/14_analytic_model_and_audit.py`.
 
-## Handoff Notes
+## Handoff notes
 
 If someone else takes over this project, the next steps are:
 
@@ -155,29 +155,6 @@ If someone else takes over this project, the next steps are:
 - Test alternative classifiers for title assignment.
 
 The current work is an illustrative model, not a direct audit of real management behavior. That limitation should remain explicit in any future publication.
-
-## AI Use Disclosure
-
-AI tools were used for code generation, debugging, mathematical checking, and documentation drafting.
-
-The project direction, research question, quality control, and decision-making were human-led. In particular:
-
-- Identifying the management-layer measurement target.
-- Catching the multi-year headcount error.
-- Requiring closed-form validation of the simulation.
-- Choosing the Vancouver open data source.
-- Enforcing matched false-positive and honesty requirements.
-
-AI assisted with implementation and formatting. It did not select the research direction or replace judgment.
-
-## Limitations
-
-1. Titles are a proxy for hierarchy, not verified reporting lines.
-2. Title classification is keyword-based and may contain errors.
-3. Some employees remained unclassified.
-4. The simulation uses synthetic tickets and assumed relay probabilities.
-5. Decision quality was not evaluated.
-6. The flattened pipeline loss rate is an assumption.
 
 ## Outputs
 
@@ -206,3 +183,26 @@ docs/white_paper.md
 ```
 
 This is a preliminary measurement and model, not a policy recommendation.
+
+## Limits
+
+1. Titles are a proxy for hierarchy, not verified reporting lines.
+2. Title classification is keyword-based and may contain errors.
+3. Some employees remained unclassified.
+4. The simulation uses synthetic tickets and assumed relay probabilities.
+5. Decision quality was not evaluated.
+6. The flattened pipeline loss rate is an assumption.
+
+## AI use
+
+AI tools were used for code generation, debugging, mathematical checking, and documentation drafting.
+
+The project direction, research question, quality control, and decision-making were human-led. In particular:
+
+- Identifying the management-layer measurement target.
+- Catching the multi-year headcount error.
+- Requiring closed-form validation of the simulation.
+- Choosing the Vancouver open data source.
+- Enforcing matched false-positive and honesty requirements.
+
+AI assisted with implementation and formatting. It did not select the research direction or replace judgment.

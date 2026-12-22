@@ -19,7 +19,7 @@ The gain was positive in all 500 resamples for both models.
 
 At a target false-positive rate of 5% (achieved: 3.7% to 4.5% on the test set) the picture is mixed. Gradient boosting catches more non-competitive awards with vendor history (23% against 10%), while logistic regression catches fewer (16% against 29%). At 10% and 20% false-positive rates, vendor history helps both models.
 
-## Run
+## Run it
 
 ```
 pip install pandas scikit-learn matplotlib
@@ -33,3 +33,8 @@ python scripts/07_bootstrap_auc_delta.py
 ```
 
 Run from this folder. Outputs are written to `outputs/`.
+
+## Limits
+
+- One source file of 1,602 New York City contracts; no other city or source was tested.
+- At a target false-positive rate of 5% the gain from vendor history is mixed (see Results); the AUC gain holds in all 500 resamples.
