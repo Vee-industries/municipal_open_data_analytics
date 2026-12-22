@@ -20,13 +20,13 @@ The remuneration file includes only employees earning over $75,000. It is not a 
 ```text
 municipal_coordination/
 ├── data/
-│   ├── raw/
+│   ├── raw/                              (not published: download, see Data)
 │   │   ├── remuneration.csv
 │   │   └── pay_rates.csv
 │   └── processed/
-│       ├── engineering_titles_raw.csv
+│       ├── engineering_titles_raw.csv        (not published: lists employees by name)
 │       ├── engineering_titles_cleaned.csv
-│       └── engineering_2025_deduped.csv
+│       └── engineering_2025_deduped.csv      (not published: lists employees by name)
 ├── scripts/
 │   ├── 01_inspect_data.py
 │   ├── 02_department_summary.py
@@ -41,25 +41,30 @@ municipal_coordination/
 │   ├── 11_rebuild_layer_summary_2025.py
 │   ├── 12_update_relay_vs_transform_sim.py
 │   ├── 13_generate_final_pitch.py
-│   └── 14_analytic_model_and_audit.py
+│   ├── 14_analytic_model_and_audit.py
+│   └── 15_phase_diagram_sensitivity.py
 ├── docs/
-│   └── methodology.md
+│   ├── final_pitch.md
+│   ├── white_paper.md
+│   ├── methodology.md
+│   ├── handoff.md
+│   └── ai_use_disclosure.md
 ├── outputs/
-│   ├── engineering_hierarchy_2025.csv
+│   ├── engineering_hierarchy_2025.csv        (not published: lists employees by name)
 │   ├── engineering_layer_summary_2025.csv
 │   ├── relay_vs_transform_sim_corrected.csv
 │   ├── analytic_sim_comparison.csv
 │   ├── title_classification_audit_2025.csv
 │   ├── phase_diagram_retention.png
-│   ├── final_pitch.md
-│   └── white_paper.md
+│   ├── phase_diagram_sensitivity.png
+│   └── phase_diagram_sensitivity_table.csv
 └── README.md
 ```
 
 ## How to Run
 
 1. Place the raw CSV files in `data/raw/`.
-2. Run scripts in order from `01` to `14`:
+2. Run scripts in order from `01` to `15`:
 
 ```bash
 python scripts/01_inspect_data.py
@@ -76,6 +81,7 @@ python scripts/11_rebuild_layer_summary_2025.py
 python scripts/12_update_relay_vs_transform_sim.py
 python scripts/13_generate_final_pitch.py
 python scripts/14_analytic_model_and_audit.py
+python scripts/15_phase_diagram_sensitivity.py
 ```
 
 The later scripts depend on outputs from the earlier ones.
@@ -146,7 +152,6 @@ If someone else takes over this project, the next steps are:
 - Validate title classification against a real City of Vancouver org chart.
 - Obtain real infrastructure ticket data and measure fact retention empirically.
 - Replace the assumed 5% flattened summarization loss with a measured LLM loss.
-- Add sensitivity analysis for the four routing layers assumption.
 - Test alternative classifiers for title assignment.
 
 The current work is an illustrative model, not a direct audit of real management behavior. That limitation should remain explicit in any future publication.
@@ -179,7 +184,7 @@ AI assisted with implementation and formatting. It did not select the research d
 The full analysis is in:
 
 ```text
-outputs/final_pitch.md
+docs/final_pitch.md
 ```
 
 The reproducible title classification audit is in:
@@ -197,7 +202,7 @@ outputs/phase_diagram_retention.png
 The formal white paper is in:
 
 ```text
-outputs/white_paper.md
+docs/white_paper.md
 ```
 
 This is a preliminary measurement and model, not a policy recommendation.

@@ -33,7 +33,7 @@ The remuneration file includes only employees over a salary threshold. It is not
 
 ## 3. Title Classification
 
-We normalized 719 raw titles to 200 normalized titles and assigned each to one of three layers using keyword rules.
+We normalized 719 raw titles to 220 normalized titles and assigned each to one of three layers using keyword rules.
 
 Layers:
 

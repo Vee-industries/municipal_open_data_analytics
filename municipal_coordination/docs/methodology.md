@@ -32,7 +32,7 @@ Normalization steps:
 4. Replace `" & "` with `" AND "`.
 5. Fix common letter-number errors like `IL` to `II`.
 
-After normalization, 719 raw titles reduced to 200 normalized titles.
+After normalization, 719 raw titles reduced to 220 normalized titles.
 
 ## 4. Structural Layer Classification
 

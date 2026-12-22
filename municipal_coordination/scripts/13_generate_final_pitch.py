@@ -56,7 +56,7 @@ Because the source file only includes employees earning over $75,000, the number
 
 ## Title-Derived Layer Classification
 
-We classified 200 normalized titles into three structural layers using keyword rules. This is title-based inference, not verified reporting lines.
+We classified 220 normalized titles into three structural layers using keyword rules. This is title-based inference, not verified reporting lines.
 
 | Layer | Employees | % Employees | Estimated Total Remuneration | % Remuneration |
 |---|---:|---:|---:|---:|
