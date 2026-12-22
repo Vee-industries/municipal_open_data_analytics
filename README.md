@@ -2,7 +2,7 @@
 
 Two studies on public municipal data: which New York City contracts were awarded without competition, and how information is lost across the job layers of the City of Vancouver's Engineering Services department.
 
-- **Built for:** the AI in Municipal Governance hackathon, August 2026 (two solo projects)
+- **Built for:** the AI in Municipal Governance hackathon, October 2026 (two solo projects)
 - **Status:** complete
 - **Author:** Kevin Vaillancourt, working with an AI assistant (Claude); see [AI use](#ai-use)
 - **Licence:** Apache-2.0 for the code; the data files keep their sources' terms
